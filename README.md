@@ -8,7 +8,7 @@ salesforcer's `sf_auth(username, password, security_token)` uses the SOAP `login
 
 ```r
 install.packages(c("salesforcer", "httr2", "httpuv", "remotes"))
-remotes::install_github("noverasolutions/salesforceRsfConnectNovera")
+remotes::install_github("noverasolutions/salesforceRsfConnectNovera@v0.1.0")
 ```
 
 The repo is public, so no GitHub token is needed.
