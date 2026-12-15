@@ -1,0 +1,16 @@
+Package: salesforceRsfConnectNovera
+Title: OAuth (PKCE) Login for the 'salesforcer' Package
+Version: 0.1.0
+Authors@R: person("Novera Solutions", role = c("aut", "cre"), email = "raphael.jozeau@novera.io")
+Description: Logs in to Salesforce with OAuth 2.0 authorization code + PKCE
+    (via 'httr2'), keeps the refresh token on disk for unattended runs, and
+    hands the access token to 'salesforcer'. Replaces sf_auth() with a
+    username and password, which relies on the SOAP login() call that
+    Salesforce retires in Summer '27.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.0)
+Imports:
+    httr2 (>= 1.0.0),
+    httpuv,
+    salesforcer
